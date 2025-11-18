@@ -1,28 +1,18 @@
-# Real Estate Rental Platform (crypto payment system)
+# Real Estate Rental – API Test (Smart Contract Integration)
 
-Rental Platform aims to revolutionize the rental property market by integrating cryptocurrency payments into a secure, scalable platform that simplifies transactions for property owners and tenants.
+This repository is based on the shared **Real Estate Rental** backend project and extended with a new API endpoint for the technical test.
 
-![alt text](public/real-estate.png)
+> Task:  
+> Create a new API in the shared project that can integrate with smart contracts, fetch some info from any smart contract, and show the result in the console (no frontend needed).
 
-### Support a multi-currency crypto payment system.
+---
 
-A secure crypto payment system that allows users to pay rent or make deposits using cryptocurrencies.
+## What I implemented
 
-![alt text](public/marketplace.png)
+- **New endpoint**: `GET /arifapitest`
+- **Route file**: `server/routes/arifapitest.js`
+- **Registered in**: `server/app.js`:
 
-### 🔥 Web3 is not a temporary trend - it is the future of the Internet!
-
-#### 🚀 Are you ready to enter the Web3 Era? Let's explore a decentralized world today!
-
-
-### Install dependencies
-
-```
-   npm install
-```
-
-### Run on localhost
-
-```
-   npm start
-```
+  ```js
+  const arifTestRoute = require('./routes/arifapitest');
+  app.use('/', arifTestRoute);
